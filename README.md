@@ -1,18 +1,58 @@
-# My-Steam-Themes
-My Steam Themes for SteamCustomizer!
+# 🎮 My Steam Themes
 
-My themes that use [SteamCustomizer](https://steamcustomizer.com/)
+My custom Steam themes made for use with SteamCustomizer.
 
-My Themes:
+All themes here are designed to work with:  
+👉 https://steamcustomizer.com/
 
-1. FPA: [Download](https://github.com/MarshMeadow/My-Steam-Themes/releases/download/FPA/Enhanced.FPA.Steam.stskin)
+---
 
-2. ...
+## 🎨 My Themes
 
-Others: Coming Soon!
+### 🟦 FPA
+A custom enhanced Steam skin.
 
-How to install:
+- 📥 Download:  
+  https://github.com/MarshMeadow/My-Steam-Themes/releases/download/FPA/Enhanced.FPA.Steam.stskin
 
-1. Go to [SteamCustomizer](https://steamcustomizer.com/)
-2. Go to [Explore](https://community.steamcustomizer.com/explore) to pick a skin.
-3. Go to [Download Tool](https://steamcustomizer.com/download) to download the tool to install the skins into your steam app.
+---
+
+### ➕ More Themes
+Coming soon...
+
+---
+
+## ⚙️ How to Install
+
+### 1. Visit SteamCustomizer
+👉 https://steamcustomizer.com/
+
+### 2. Explore Skins
+Browse available community skins here:  
+👉 https://community.steamcustomizer.com/explore
+
+### 3. Download the Tool
+Install the Steam skin tool:  
+👉 https://steamcustomizer.com/download
+
+### 4. Apply Your Theme
+- Open SteamCustomizer
+- Import your `.stskin` file
+- Apply it to Steam
+- Restart Steam if needed
+
+---
+
+## 💡 Notes
+
+- These themes require SteamCustomizer to work
+- Always close Steam before applying a new skin
+- Some Steam updates may temporarily break skin compatibility
+
+---
+
+## 🚀 Future Updates
+
+- More Steam themes coming soon
+- UI improvements
+- Different style packs (minimal, neon, dark, etc.)
