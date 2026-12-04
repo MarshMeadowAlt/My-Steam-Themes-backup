@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/My-Steam-Themes](https://github.com/MarshMeadow/My-Steam-Themes)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # 🎮 My Steam Themes
 
 My custom Steam themes made for use with SteamCustomizer.
